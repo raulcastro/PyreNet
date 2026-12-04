@@ -1,47 +1,54 @@
-# PyreNet: Sistema Autonomo de Deteccion Temprana y Monitoreo de Incendios Forestales
+# PyreNet: Sistema Autónomo de Detección Temprana y Monitoreo de Incendios Forestales
 
-Proyecto desarrollado para el Examen #2 de la asignatura Introduccion a la Ingenieria en Computacion (Semestre 2027-1).
+Proyecto desarrollado para el Examen #2 de la asignatura Introducción a la Ingeniería en Computación (Semestre 2027-1).
 
 ## Integrantes del Equipo
-* Raul David Castro Silva (No. Cuenta: 427255269)
-* Johann Emmanuel Mendoza Nunez (No. Cuenta: 427356782)
-* Gerardo Gael Dominguez Ley (No. Cuenta: 427382927)
+* Raúl David Castro Silva (No. Cuenta: 427255269)
+* Johann Emmanuel Mendoza Núñez (No. Cuenta: 427356782)
+* Gerardo Gael Domínguez Ley (No. Cuenta: 427382927)
 
 ---
 
 ## Estructura del Repositorio
-* `README.md`: Documentacion general del proyecto y bitacora de comandos Git.
-* `documento/`: Carpeta que contiene el codigo fuente en LaTeX (`.tex`) y el reporte compilado en formato PDF.
-* `poster/`: Materiales e infografia para la presentación en clase.
+* `README.md`: Documentación general del proyecto y bitácora de comandos Git.
+* `infografia.jpeg`: Infografía oficial del proyecto PyreNet.
+* `documento/`: Carpeta que contiene el código fuente en LaTeX (`.tex`), el logotipo y el reporte compilado en formato PDF.
+* `poster/`: Materiales e infografía para la presentación en clase.
+
+---
+
+## Enlace al Repositorio Remoto
+Puedes acceder al código fuente y al historial completo del proyecto en el siguiente enlace de GitHub:
+[https://github.com/raulcastro/PyreNet](https://github.com/raulcastro/PyreNet)
 
 ---
 
 ## Comandos Git Utilizados en el Proyecto
 
-La rubrica del examen solicita mostrar las ramas creadas y el historial de comandos ejecutados durante el desarrollo del proyecto por parte del equipo. A continuacion se enlistan los comandos utilizados:
+La rúbrica del examen solicita mostrar las ramas creadas y el historial de comandos ejecutados durante el desarrollo del proyecto por parte del equipo. A continuación se enlistan los comandos utilizados:
 
-### 1. Configuracion de identidad de los colaboradores
-Cada integrante configuro su entorno local en Git para registrar sus contribuciones al repositorio:
+### 1. Configuración de identidad de los colaboradores
+Cada integrante configuró su entorno local en Git para registrar sus contribuciones al repositorio:
 
-**Configuracion de Raul:**
+**Configuración de Raúl:**
 ```bash
 git config --global user.name "Raul David Castro Silva"
 git config --global user.email "427255269@enesmerida.unam.mx"
 ```
 
-**Configuracion de Johann:**
+**Configuración de Johann:**
 ```bash
-git config --global user.name "Johann Emmanuel Mendoza Nunez"
+git config --global user.name "Johann Emmanuel Mendoza Núñez"
 git config --global user.email "427356782@enesmerida.unam.mx"
 ```
 
-**Configuracion de Gael:**
+**Configuración de Gael:**
 ```bash
-git config --global user.name "Gerardo Gael Dominguez Ley"
+git config --global user.name "Gerardo Gael Domínguez Ley"
 git config --global user.email "427382927@enesmerida.unam.mx"
 ```
 
-### 2. Clonacion del repositorio remoto
+### 2. Clonación del repositorio remoto
 ```bash
 # Clonar el repositorio remoto desde GitHub
 git clone https://github.com/raulcastro/PyreNet.git
@@ -50,25 +57,25 @@ git clone https://github.com/raulcastro/PyreNet.git
 cd PyreNet
 ```
 
-### 3. Creacion y gestion de ramas (Branching Strategy)
+### 3. Creación y gestión de ramas (Branching Strategy)
 Para cumplir con el requerimiento de control de versiones y trabajo colaborativo, se crearon distintas ramas de trabajo:
 ```bash
 # Crear y cambiar a la rama de desarrollo (develop)
 git checkout -b develop
 
-# Crear una rama especifica para la documentacion en LaTeX
+# Crear una rama específica para la documentación en LaTeX
 git checkout -b feature/documentacion-latex
 
 # Volver a la rama develop para integrar avances
 git checkout develop
 ```
 
-### 4. Registro de cambios, confirmaciones (Commits) y envios (Push)
+### 4. Registro de cambios, confirmaciones (Commits) y envíos (Push)
 ```bash
 # Verificar el estatus del repositorio
 git status
 
-# Anadir archivos al area de preparacion (staging area)
+# Añadir archivos al área de preparación (staging area)
 git add .
 
 # Confirmar los cambios con un mensaje descriptivo
@@ -77,8 +84,11 @@ git commit -m "docs: add initial project README and git workflow documentation"
 # Subir los cambios de la rama develop al repositorio remoto
 git push origin develop
 
-# Cambiar a master para la integracion y entrega final
+# Cambiar a master para la integración y entrega final
 git checkout master
 git merge develop
 git push origin master
 ```
+
+---
+*“Por mi raza hablará el espíritu”*
