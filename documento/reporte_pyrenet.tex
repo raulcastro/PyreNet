@@ -1,0 +1,164 @@
+\documentclass[12pt,a4paper]{article}
+
+% Paquetes esenciales
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{geometry}
+\geometry{top=2.5cm, bottom=2.5cm, left=2.5cm, right=2.5cm}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{caption}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+
+% Configuración de hyperref
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdftitle={PyreNet - Sistema de Monitoreo para Combate de Incendios Forestales},
+    pdfauthor={Raúl, Johan, Gael}
+}
+
+% Configuración de títulos
+\titleformat{\section}{\large\bfseries}{\thesection.}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{1em}{}
+
+% Encabezados y pies de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{PyreNet - Examen \#2}
+\fancyhead[R]{Ingeniería en Computación - UNAM}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\begin{document}
+
+% ===================== PORTADA =====================
+\begin{titlepage}
+    \centering
+    \vspace*{1.5cm}
+    
+    {\Large\bfseries Universidad Nacional Autónoma de México}\\[0.4cm]
+    {\Large ENES Unidad Mérida}\\[0.2cm]
+    {\large Ingeniería en Computación}\\[0.2cm]
+    {\large Semestre 2027-1 | Grupo 1101}\\[1.5cm]
+    
+    {\huge\bfseries PyreNet}\\[0.3cm]
+    {\Large Sistema Autónomo de Detección Temprana y Monitoreo de Incendios Forestales mediante Redes Inalámbricas y IoT}\\[1.5cm]
+    
+    {\large
+    \textbf{Asignatura:} Introducción a la Ingeniería en Computación\\[0.3cm]
+    \textbf{Profesores:} 
+    Dr. Erick Salcedo Álvarez \\ 
+    M.I. César Alberto Liera Grijalva\\[1cm]
+    
+    \textbf{Integrantes del Equipo:}\\[0.2cm]
+    \begin{tabular}{ll}
+        Raúl David Castro Silva & (No. Cuenta: 427255269) \\
+        Johann Emmanuel Mendoza Núñez & (No. Cuenta: 427356782) \\
+        Gerardo Gael Domínguez Ley & (No. Cuenta: 427382927) \\
+    \end{tabular}}\\[1.5cm]
+    
+    \vfill
+    {\large Mérida, Yucatán, México}\\[0.3cm]
+    {\large Diciembre de 2026}
+\end{titlepage}
+
+% ===================== ÍNDICE =====================
+\newpage
+\tableofcontents
+\newpage
+
+% ===================== CONTENIDO =====================
+
+\section{Resumen Ejecutivo}
+Los incendios forestales representan una de las mayores catástrofes ecológicas y económicas a nivel global. En la mayoría de los casos, la propagación descontrolada ocurre debido al retraso en la detección temprana en zonas de difícil acceso, donde la intervención humana es limitada y la infraestructura de comunicación tradicional es inexistente. \textbf{PyreNet} es una propuesta de arquitectura de sistemas embebidos y redes distribuidas diseñada para la supervisión ambiental continua, detección automatizada de puntos de ignición (\textit{hotspots}) y emisión de alertas geolocalizadas en tiempo real hacia los cuerpos de emergencia y protección civil. Este documento detalla el diseño conceptual, la arquitectura tecnológica, el marco de propiedad intelectual y la estrategia de control de versiones implementada por el equipo.
+
+\section{Objetivos}
+\subsection{Objetivo General}
+Diseñar una arquitectura conceptual y funcional de un sistema autónomo basado en IoT (\textit{Internet of Things}) y redes malladas para la detección temprana y mitigación de incendios forestales en zonas remotas de difícil acceso.
+
+\subsection{Objetivos Específicos}
+\begin{itemize}
+    \item Plantear una red de nodos sensores de bajo consumo energético alimentados por energía solar.
+    \item Diseñar la topología de comunicación inalámbrica tolerante a fallos mediante redes en malla (\textit{Mesh Networks}).
+    \item Estructurar un módulo central de procesamiento y visualización de datos geoespaciales en tiempo real.
+    \item Documentar rigurosamente el proyecto mediante control de versiones en GitHub y especificaciones formales en LaTeX.
+\end{itemize}
+
+\section{Desarrollo del Proyecto y Arquitectura}
+El sistema se compone de tres capas tecnológicas principales que garantizan la captura, transmisión y análisis eficiente de la información ambiental:
+
+\subsection{Capa 1: Adquisición de Datos en Campo (Nodos Sensores)}
+Los nodos se despliegan estratégicamente en puntos de alto riesgo dentro de la zona forestal. Cada dispositivo integra un microcontrolador de bajo consumo energético (como la familia ESP32), acompañado de sensores de:
+\begin{itemize}
+    \item Temperatura ambiente y humedad relativa.
+    \item Presencia de gases de combustión y monóxido de carbono (CO/CO2).
+    \item Temperatura superficial mediante módulos térmicos infrarrojos de bajo costo.
+\end{itemize}
+Cada nodo opera de forma autónoma gracias a una celda solar compacta y una batería de respaldo recargable.
+
+\subsection{Capa 2: Red de Comunicación Inalámbrica (Topología Mesh / LoRa)}
+Debido a la ausencia completa de cobertura celular en áreas forestales profundas, los nodos no pueden transmitir directamente a internet. Por ello, se implementa una topología de red en malla (\textit{Mesh}) combinada con tecnología \textit{LoRa} (\textit{Long Range}). Los nodos rebotan los paquetes de datos entre vecinos hasta alcanzar una estación central (\textit{Gateway}). Si un nodo resulta dañado por el fuego, la red recalcula automáticamente una ruta alterna, garantizando la resiliencia del sistema.
+
+\subsection{Capa 3: Procesamiento Central y Dashboard de Alertas}
+El \textit{Gateway} central recolecta las transmisiones y ejecuta algoritmos de filtrado para evitar falsas alarmas. Al detectarse un umbral crítico de calor y gases, el sistema genera de forma automatizada una alerta geolocalizada con coordenadas GPS precisas, la cual es transmitida por enlace satelital o celular (en la periferia) hacia un panel de control interactivo operado por bomberos y brigadistas.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[scale=0.9, every node/.style={transform shape}]
+    % Capa 1
+    \node[draw, rounded corners, fill=blue!10, text width=3cm, align=center] (nodos) at (0,4) {\textbf{Capa 1: Nodos Sensores}\\(ESP32 + Sensores)};
+    % Capa 2
+    \node[draw, rounded corners, fill=orange!10, text width=3cm, align=center] (red) at (5,4) {\textbf{Capa 2: Red Mesh / LoRa}\\(Transmisión)};
+    % Capa 3
+    \node[draw, rounded corners, fill=green!10, text width=3cm, align=center] (cloud) at (10,4) {\textbf{Capa 3: Servidor}\\(Alertas y GPS)};
+    
+    % Flechas
+    \draw[->, thick] (nodos) -- (red);
+    \draw[->, thick] (red) -- (cloud);
+\end{tikzpicture}
+\caption{Diagrama de bloques de la arquitectura de tres capas de PyreNet.}
+\label{fig:arquitectura}
+\end{figure}
+
+\section{Propiedad Intelectual y Marco Tecnológico}
+Para la conceptualización y desarrollo de PyreNet, se adoptan estándares abiertos y marcos de licenciamiento existentes que fomentan la interoperabilidad y el desarrollo colaborativo:
+\begin{itemize}
+    \item \textbf{Hardware Abierto (Open Hardware):} Los diseños esquemáticos y la selección de componentes se alinean con los principios de la \textit{CERN Open Hardware Licence (CERN OHL)}, permitiendo la libre modificación y auditoría del hardware de los nodos sensores.
+    \item \textbf{Protocolos de Red (LPWAN / LoRaWAN):} Se utiliza el estándar abierto de comunicación administrado por la \textit{LoRaWAN Alliance}, asegurando protocolos de transmisión de baja potencia y largo alcance sin depender de patentes privativas.
+    \item \textbf{Licenciamiento de Software:} El código del servidor central, scripts de procesamiento y la interfaz web se rigen bajo la licencia \textit{MIT}, facilitando su adopción académica e institucional.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{llp{6cm}}
+\toprule
+\textbf{Componente} & \textbf{Tipo} & \textbf{Estándar / Licencia de Referencia} \\
+\midrule
+Nodos Sensores & Hardware Embebido & CERN Open Hardware Licence \\
+Comunicación & Inalámbrica (RF) & LoRa / LoRaWAN Alliance \\
+Software / Dashboard & Aplicación Web & Licencia MIT (Open Source) \\
+Documentación & Académica / Técnica & Formato LaTeX / Repositorio Git \\
+\bottomrule
+\end{tabular}
+\caption{Resumen de tecnologías y marcos de propiedad intelectual de PyreNet.}
+\label{tab:ip}
+\end{table}
+
+\section{Referencias}
+\begin{enumerate}
+    \item Salcedo Álvarez, E., \& Liera Grijalva, C. A. (2026). \textit{Apuntes y notas de la asignatura Introducción a la Ingeniería en Computación}. ENES Unidad Mérida, UNAM.
+    \item LoRa Alliance. (2025). \textit{LoRaWAN Specification v1.0.4: Regional Parameters and Open Standards}. LoRa Alliance Technical Committee.
+    \item CERN. (2024). \textit{CERN Open Hardware Licence v2: Overview and Guidelines}. European Organization for Nuclear Research.
+    \item Frank, R. (2023). \textit{IoT Architectures for Environmental Monitoring and Early Disaster Warning Systems}. IEEE Transactions on Industrial Informatics, 19(4), 3412-3421.
+\end{enumerate}
+
+\end{document}
