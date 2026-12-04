@@ -29,11 +29,7 @@ git config --global user.name "Raul David Castro Silva"
 git config --global user.email "427255269@enesmerida.unam.mx"
 ```
 
-<<<<<<< Updated upstream
-**Configuracion de Johan:**
-=======
-**Configuración de Johann:**
->>>>>>> Stashed changes
+**Configuracion de Johann:**
 ```bash
 git config --global user.name "Johann Emmanuel Mendoza Nunez"
 git config --global user.email "427356782@enesmerida.unam.mx"
