@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  4 DEC 2026 11:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  4 DEC 2026 12:26
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -835,14 +835,19 @@ s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
+<Logo-ENES.jpeg, id=47, 201.75375pt x 96.36pt>
+File: Logo-ENES.jpeg Graphic file (type jpg)
+<use Logo-ENES.jpeg>
+Package pdftex.def Info: Logo-ENES.jpeg  used on input line 49.
+(pdftex.def)             Requested size: 159.33821pt x 76.10295pt.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <14.4> on input line 63.
+(Font)              <14.4> on input line 66.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <7> on input line 63.
+(Font)              <7> on input line 66.
 [1
 
-{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
-(./reporte_pyrenet.toc
+{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map} <./Logo-
+ENES.jpeg>] (./reporte_pyrenet.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 LaTeX Font Info:    External font `cmex10' loaded for size
@@ -868,9 +873,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.77 \newpage
+l.80 \newpage
               [1]
-Overfull \hbox (5.44695pt too wide) in paragraph at lines 82--83
+Overfull \hbox (5.44695pt too wide) in paragraph at lines 85--86
 []\OT1/cmr/m/n/12 Los in-cen-dios fo-res-ta-les re-pre-sen-tan una de las ma-yo
 -res cat^^Sastro-fes ecol^^Sogi-cas y econ^^Somi-
  []
@@ -886,7 +891,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 ! Argument of \language@active@arg> has an extra }.
 <inserted text> 
                 \par 
-l.125     \draw[->, thick]
+l.128     \draw[->, thick]
                            (nodos) -- (red);
 I've run across a `}' that doesn't seem to match anything.
 For example, `\def\a#1{...}' and `\a}' would produce
@@ -899,7 +904,7 @@ Runaway argument?
 ! Paragraph ended before \language@active@arg> was complete.
 <to be read again> 
                    \par 
-l.125     \draw[->, thick]
+l.128     \draw[->, thick]
                            (nodos) -- (red);
 I suspect you've forgotten a `}', causing me to apply this
 control sequence to too much text. How can we recover?
@@ -910,7 +915,7 @@ Runaway argument?
 ! Paragraph ended before \pgfkeys@addpath was complete.
 <to be read again> 
                    \par 
-l.125     \draw[->, thick]
+l.128     \draw[->, thick]
                            (nodos) -- (red);
 I suspect you've forgotten a `}', causing me to apply this
 control sequence to too much text. How can we recover?
@@ -919,7 +924,7 @@ My plan is to forget the whole thing and hope for the best.
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.125     \draw[->, thick]
+l.128     \draw[->, thick]
                            (nodos) -- (red);
 The control sequence marked <to be read again> should
 not appear between \csname and \endcsname.
@@ -927,7 +932,7 @@ not appear between \csname and \endcsname.
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.125     \draw[->, thick]
+l.128     \draw[->, thick]
                            (nodos) -- (red);
 The control sequence marked <to be read again> should
 not appear between \csname and \endcsname.
@@ -935,7 +940,7 @@ not appear between \csname and \endcsname.
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.125     \draw[->, thick]
+l.128     \draw[->, thick]
                            (nodos) -- (red);
 The control sequence marked <to be read again> should
 not appear between \csname and \endcsname.
@@ -945,7 +950,7 @@ Runaway argument?
 ! Paragraph ended before \pgfkeys@splitter was complete.
 <to be read again> 
                    \par 
-l.125     \draw[->, thick]
+l.128     \draw[->, thick]
                            (nodos) -- (red);
 I suspect you've forgotten a `}', causing me to apply this
 control sequence to too much text. How can we recover?
@@ -956,7 +961,7 @@ Missing character: There is no / in font nullfont!
 ! Argument of \language@active@arg> has an extra }.
 <inserted text> 
                 \par 
-l.126     \draw[->, thick]
+l.129     \draw[->, thick]
                            (red) -- (cloud);
 I've run across a `}' that doesn't seem to match anything.
 For example, `\def\a#1{...}' and `\a}' would produce
@@ -969,7 +974,7 @@ Runaway argument?
 ! Paragraph ended before \language@active@arg> was complete.
 <to be read again> 
                    \par 
-l.126     \draw[->, thick]
+l.129     \draw[->, thick]
                            (red) -- (cloud);
 I suspect you've forgotten a `}', causing me to apply this
 control sequence to too much text. How can we recover?
@@ -980,7 +985,7 @@ Runaway argument?
 ! Paragraph ended before \pgfkeys@addpath was complete.
 <to be read again> 
                    \par 
-l.126     \draw[->, thick]
+l.129     \draw[->, thick]
                            (red) -- (cloud);
 I suspect you've forgotten a `}', causing me to apply this
 control sequence to too much text. How can we recover?
@@ -989,7 +994,7 @@ My plan is to forget the whole thing and hope for the best.
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.126     \draw[->, thick]
+l.129     \draw[->, thick]
                            (red) -- (cloud);
 The control sequence marked <to be read again> should
 not appear between \csname and \endcsname.
@@ -997,7 +1002,7 @@ not appear between \csname and \endcsname.
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.126     \draw[->, thick]
+l.129     \draw[->, thick]
                            (red) -- (cloud);
 The control sequence marked <to be read again> should
 not appear between \csname and \endcsname.
@@ -1005,7 +1010,7 @@ not appear between \csname and \endcsname.
 ! Missing \endcsname inserted.
 <to be read again> 
                    \scan_stop: 
-l.126     \draw[->, thick]
+l.129     \draw[->, thick]
                            (red) -- (cloud);
 The control sequence marked <to be read again> should
 not appear between \csname and \endcsname.
@@ -1015,7 +1020,7 @@ Runaway argument?
 ! Paragraph ended before \pgfkeys@splitter was complete.
 <to be read again> 
                    \par 
-l.126     \draw[->, thick]
+l.129     \draw[->, thick]
                            (red) -- (cloud);
 I suspect you've forgotten a `}', causing me to apply this
 control sequence to too much text. How can we recover?
@@ -1050,10 +1055,10 @@ Package rerunfilecheck Info: File `reporte_pyrenet.out' has not changed.
 (rerunfilecheck)             Checksum: 459159D97B192E674252E3DB0163EDA6;2246.
  ) 
 Here is how much of TeX's memory you used:
- 32967 strings out of 467525
- 767995 string characters out of 5418982
+ 32974 strings out of 467525
+ 768141 string characters out of 5418982
  1297170 words of memory out of 5000000
- 61398 multiletter control sequences out of 15000+600000
+ 61405 multiletter control sequences out of 15000+600000
  633543 words of font info for 59 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,12n,104p,901b,848s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -1061,10 +1066,10 @@ Here is how much of TeX's memory you used:
 ></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><
 /usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb></u
 sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on reporte_pyrenet.pdf (5 pages, 83174 bytes).
+Output written on reporte_pyrenet.pdf (5 pages, 96835 bytes).
 PDF statistics:
- 112 PDF objects out of 1000 (max. 8388607)
+ 113 PDF objects out of 1000 (max. 8388607)
  96 compressed objects within 1 object stream
  21 named destinations out of 1000 (max. 500000)
- 93 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 98 words of extra memory for PDF output out of 10000 (max. 10000000)
 
