@@ -13,7 +13,6 @@ Proyecto desarrollado para el Examen #2 de la asignatura Introducción a la Inge
 * `README.md`: Documentación general del proyecto y bitácora de comandos Git.
 * `infografia.jpeg`: Infografía oficial del proyecto PyreNet.
 * `documento/`: Carpeta que contiene el código fuente en LaTeX (`.tex`), el logotipo (`Logo-ENES.jpeg`) y el reporte compilado en formato PDF (`reporte_pyrenet.pdf`).
-* `poster/`: Materiales e infografía para la presentación en clase.
 
 ---
 
