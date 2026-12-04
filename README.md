@@ -12,7 +12,7 @@ Proyecto desarrollado para el Examen #2 de la asignatura Introducción a la Inge
 ## Estructura del Repositorio
 * `README.md`: Documentación general del proyecto y bitácora de comandos Git.
 * `infografia.jpeg`: Infografía oficial del proyecto PyreNet.
-* `documento/`: Carpeta que contiene el código fuente en LaTeX (`.tex`), el logotipo y el reporte compilado en formato PDF.
+* `documento/`: Carpeta que contiene el código fuente en LaTeX (`.tex`), el logotipo (`Logo-ENES.jpeg`) y el reporte compilado en formato PDF (`reporte_pyrenet.pdf`).
 * `poster/`: Materiales e infografía para la presentación en clase.
 
 ---
@@ -20,6 +20,21 @@ Proyecto desarrollado para el Examen #2 de la asignatura Introducción a la Inge
 ## Enlace al Repositorio Remoto
 Puedes acceder al código fuente y al historial completo del proyecto en el siguiente enlace de GitHub:
 [https://github.com/raulcastro/PyreNet](https://github.com/raulcastro/PyreNet)
+
+---
+
+## Instrucciones para Compilar el Reporte en LaTeX
+
+Si deseas compilar nuevamente el documento en formato PDF a partir del código fuente, asegúrate de tener instalado un entorno de TeX (como TeX Live o MiKTeX) con los paquetes necesarios (incluyendo `babel`, `geometry`, `fancyhdr`, `tocloft`, etc.), y sigue estos pasos desde la terminal:
+
+```bash
+# 1. Entrar a la carpeta del documento
+cd documento/
+
+# 2. Compilar con pdflatex (se recomienda ejecutar dos veces para generar correctamente el índice y las referencias cruzadas)
+pdflatex reporte_pyrenet.tex
+pdflatex reporte_pyrenet.tex
+```
 
 ---
 
